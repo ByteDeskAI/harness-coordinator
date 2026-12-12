@@ -4,10 +4,62 @@
     "harnessPrompt": "List all agent sessions, starting with those that need my attention.",
     "command": "/agent-sessions list"
   },
-  "claude plugin test .\nnode scripts/check-atoms.mjs": "Test the Claude Code plugin in this directory.\nCheck the plugin's UI atoms for parity.",
+  "claude plugin test .\nnode scripts/check-atoms.mjs": {
+    "harnessPrompt": "Test the Claude Code plugin in this directory.\nCheck the plugin's UI atoms for parity.",
+    "steps": [
+      {
+        "harnessPrompt": "Test the Claude Code plugin in this directory.",
+        "command": "claude plugin test ."
+      },
+      {
+        "harnessPrompt": "Check the plugin's UI atoms for parity.",
+        "command": "node scripts/check-atoms.mjs"
+      }
+    ]
+  },
   "/plugin install harness-coordinator@ryanhelms": "Install Harness Coordinator in Claude Code from the ryanhelms marketplace.",
-  "cd site\nnpm ci --ignore-scripts --no-fund --no-audit\nnpm run typecheck\nnpm test\nnpm run check:rules\nnpm run validate:deploy\nnpm run build": "Work in the site directory.\nInstall the locked dependencies with scripts, funding prompts and audit disabled.\nCheck TypeScript.\nRun the tests.\nCheck rulebook synchronization.\nValidate the deployment settings.\nBuild the site locally.",
-  "ls ~/.local/state/harness-coordinator/spawns/\nrm ~/.local/state/harness-coordinator/spawns/<the scope's file>.json": "List the saved coordinator spawn records.\nAfter I confirm the scope, remove only its JSON record.",
+  "cd site\nnpm ci --ignore-scripts --no-fund --no-audit\nnpm run typecheck\nnpm test\nnpm run check:rules\nnpm run validate:deploy\nnpm run build": {
+    "harnessPrompt": "Work in the site directory.\nInstall the locked dependencies with scripts, funding prompts and audit disabled.\nCheck TypeScript.\nRun the tests.\nCheck rulebook synchronization.\nValidate the deployment settings.\nBuild the site locally.",
+    "steps": [
+      {
+        "harnessPrompt": "In the site directory, install locked dependencies without lifecycle scripts, funding messages or an audit.",
+        "command": "cd site\nnpm ci --ignore-scripts --no-fund --no-audit"
+      },
+      {
+        "harnessPrompt": "Check TypeScript in the site directory.",
+        "command": "npm run typecheck"
+      },
+      {
+        "harnessPrompt": "Run tests in the site directory.",
+        "command": "npm test"
+      },
+      {
+        "harnessPrompt": "Verify Rulebook synchronization from the site directory.",
+        "command": "npm run check:rules"
+      },
+      {
+        "harnessPrompt": "Validate deployment settings in the site directory.",
+        "command": "npm run validate:deploy"
+      },
+      {
+        "harnessPrompt": "Build the site locally from its directory.",
+        "command": "npm run build"
+      }
+    ]
+  },
+  "ls ~/.local/state/harness-coordinator/spawns/\nrm ~/.local/state/harness-coordinator/spawns/<the scope's file>.json": {
+    "harnessPrompt": "List the saved coordinator spawn records.\nAfter I confirm the scope, remove only its JSON record.",
+    "steps": [
+      {
+        "harnessPrompt": "List the saved coordinator spawn records.",
+        "command": "ls ~/.local/state/harness-coordinator/spawns/"
+      },
+      {
+        "harnessPrompt": "After I confirm the scope, remove only its JSON record under ~/.local/state/harness-coordinator/spawns/.",
+        "command": "rm ~/.local/state/harness-coordinator/spawns/<the scope's file>.json"
+      }
+    ]
+  },
   "/agent-board [session name]": {
     "harnessPrompt": "Open the fleet board and focus the storefront session.",
     "command": "/agent-board storefront"

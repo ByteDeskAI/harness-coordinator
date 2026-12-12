@@ -76,7 +76,17 @@
     {
       "title": "Run local plugin tests and atom parity checks",
       "harnessPrompt": "Test the Claude Code plugin in this directory.\nCheck the plugin's UI atoms for parity.",
-      "command": "claude plugin test . && node scripts/check-atoms.mjs"
+      "command": "claude plugin test . && node scripts/check-atoms.mjs",
+      "steps": [
+        {
+          "harnessPrompt": "Test the Claude Code plugin in this directory.",
+          "command": "claude plugin test ."
+        },
+        {
+          "harnessPrompt": "Check the plugin's UI atoms for parity.",
+          "command": "node scripts/check-atoms.mjs"
+        }
+      ]
     }
   ],
   "releases": [
