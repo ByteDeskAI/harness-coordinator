@@ -74,9 +74,9 @@
       "command": "/agent-sessions"
     },
     {
-      "title": "Run local plugin tests and atom parity checks",
-      "harnessPrompt": "Test the Claude Code plugin in this directory.\nCheck the plugin's UI atoms for parity.",
-      "command": "claude plugin test . && node scripts/check-atoms.mjs",
+      "title": "Test the plugin, check atom parity and validate staged metadata",
+      "harnessPrompt": "Test the Claude Code plugin in this directory.\nCheck the plugin's UI atoms for parity.\nCheck staged version and Plugin Forge metadata.",
+      "command": "claude plugin test . && node scripts/check-atoms.mjs && node scripts/check-lifecycle.mts",
       "steps": [
         {
           "harnessPrompt": "Test the Claude Code plugin in this directory.",
@@ -85,6 +85,10 @@
         {
           "harnessPrompt": "Check the plugin's UI atoms for parity.",
           "command": "node scripts/check-atoms.mjs"
+        },
+        {
+          "harnessPrompt": "Check staged version and Plugin Forge metadata.",
+          "command": "node scripts/check-lifecycle.mts"
         }
       ]
     }

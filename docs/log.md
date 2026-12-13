@@ -2,6 +2,7 @@
 
 ## 2026-12-13
 
+- Added [Plugin Forge checks](guides/configuration-and-state.md#plugin-forge-checks) for staged versions and adoption metadata, plus repository drift checks in CI.
 - Switched the [project and site](guides/configuration-and-state.md) to the public `plugin-full` pack from `ryanhelms/rulebook-global-hub` and regenerated the lockfile and harness instructions.
 
 ## 2026-12-12

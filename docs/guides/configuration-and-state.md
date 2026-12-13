@@ -6,8 +6,8 @@ status: stable
 tags: [settings, configuration, state, notifications, limits, website]
 generated:
   by: process:codex
-  at: "2026-12-13T05:56:33Z"
-stale_after: "2027-06-13T05:56:33Z"
+  at: "2026-12-13T21:13:58Z"
+stale_after: "2027-06-13T21:13:58Z"
 ---
 
 # State Files, Settings & Limits
@@ -174,6 +174,17 @@ directory staged from `vendor.json` `output[]` (`.claude-plugin`, `hooks`, `lib`
 not shipped to the marketplace.
 
 The tests use synthetic session names and folders only.
+
+### Plugin Forge checks
+
+After staging changes to version files or `.forge/` metadata, run
+`node scripts/check-lifecycle.mts` from the repository root. The pre-commit hook
+runs this check before the documentation checks. It reads the Git index, so
+stage corrections before retrying.
+
+The Plugin Forge workflow compares the repository with the baseline in
+`.forge/baseline.json` on pull requests, on Mondays and on manual runs.
+Review reported differences before updating the baseline.
 
 ## Documentation site
 

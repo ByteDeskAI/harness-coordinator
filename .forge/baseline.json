@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": ".claude-plugin/plugin.json",
+      "owner": "shared",
+      "sha256": "4771d62c2fec1a3dd8e6ae1e8f43dfac8a8d191efee00b5a08a8086a01fa93db"
+    },
+    {
+      "path": "capabilities.json",
+      "owner": "shared",
+      "sha256": "a555b41b4e741068543396222bf05c7e7a89d14a144f153499b235c5147d69c4"
+    },
+    {
+      "path": "site/package.json",
+      "owner": "shared",
+      "sha256": "b4810b5ffc01f40fb0d09de8a36c1e58e702fde75b38e8749e4231366564780e"
+    },
+    {
+      "path": "site/package-lock.json",
+      "owner": "shared",
+      "sha256": "4a2c7184fc4d6e0831e331fa6876ecdf702154b246d5872ad2ee587c3671d0e3"
+    },
+    {
+      "path": "vendor.json",
+      "owner": "shared",
+      "sha256": "3f6a655018531a620afa6f1488c9b6f8d0efddb86701cb6a80f39d9ad98a8cd0"
+    },
+    {
+      "path": "scripts/check-lifecycle.mts",
+      "owner": "shared",
+      "sha256": "90b67132692798b1a18e885f36c78a27dfbd3dbfb07818d83312705477e7f098"
+    },
+    {
+      "path": ".githooks/pre-commit",
+      "owner": "shared",
+      "sha256": "24e72ac6bbbe49359a22507d6157ff0799f0a61dc630eed355fdfd139fea2f85"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "owner": "shared",
+      "sha256": "8ccdf409505ddb53e4d3cab693a445db866bc3640e794e0474e0787b437bcc87"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "owner": "shared",
+      "sha256": "d05c186eb6b750f69d6a65e48a796625d5d7639e202531d3ae6d953757564669"
+    },
+    {
+      "path": ".github/workflows/deploy-site.yml",
+      "owner": "shared",
+      "sha256": "bf0f4cc261d80b01bb1d0b1912148f1004f8e1d85e3d08c0ab8f9fa1743928de"
+    },
+    {
+      "path": ".github/workflows/vendor.yml",
+      "owner": "shared",
+      "sha256": "200ca14805c288799b507926bd23e305b2d4d1cb942664239ff8c56c507063c1"
+    },
+    {
+      "path": ".github/workflows/forge-check.yml",
+      "owner": "shared",
+      "sha256": "71555d4afd1fd18d6968d75b81999d6ceb7d5761928d2aef98c578e5bef0714b"
+    },
+    {
+      "path": ".github/workflows/sync-ryanhelms-deps.yml",
+      "owner": "shared",
+      "sha256": "9e98c9926146585a2cffcc323907d85cf4d2a1cfac1765168f5e1e3830a20fcf"
+    },
+    {
+      "path": "site/deploy.config.json",
+      "owner": "shared",
+      "sha256": "8651c3975ab3e93c5787ad6dd1498c47499d7389fba2aa3f0b34ac14b97222b6"
+    },
+    {
+      "path": "site/plugin.site.json",
+      "owner": "shared",
+      "sha256": "3f53bccc88d5ac87800c2654907085844d4134c3e2d6eff3425f50e058260951"
+    },
+    {
+      "path": "docs/index.md",
+      "owner": "plugin",
+      "sha256": "a6156e3cc796662f3362b4f44c04f5f2e44771cdfffdeb425cc6dbac902c7ea4"
+    },
+    {
+      "path": ".rules/config.json",
+      "owner": "rulebook",
+      "sha256": "af51b2df387a2998648e99067eed923013411242fa5129e467a896a2c1f904bd"
+    },
+    {
+      "path": ".rules/sync.mjs",
+      "owner": "rulebook",
+      "sha256": "03bf19e5a793b1d28fb17610947f4b73e04667af37bd59815ef64b504b95c5be"
+    },
+    {
+      "path": "site/scripts/check-docs-precommit.mjs",
+      "owner": "template",
+      "sha256": "e7c162269dff3c20b6953cb6320d5b6ffb12292ca9fd39109ae4178eac73903f"
+    },
+    {
+      "path": "site/scripts/validate-deploy-config.mjs",
+      "owner": "template",
+      "sha256": "099605df842815c7a8cc9699928f4becbaaf0ced7de4ace5c663ddc8de7c53e7"
+    },
+    {
+      "path": "site/scripts/configure-deploy.mjs",
+      "owner": "template",
+      "sha256": "1f3a33186fe55e908570d85cc00b63e4042cbbe9c001d40b4a6906cbeb1c14ee"
+    },
+    {
+      "path": "site/scripts/sync-ryanhelms-deps.mjs",
+      "owner": "template",
+      "sha256": "dc1a3ae44fb55feae2b92e0a34dc089927205e0968cefe49621c1c0ac621df63"
+    }
+  ]
+}
