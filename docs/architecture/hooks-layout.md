@@ -6,8 +6,8 @@ status: stable
 tags: [architecture, hooks, validator, atoms]
 generated:
   by: plugin-forge/0.4.0
-  at: "2026-12-11T13:30:00Z"
-stale_after: "2027-06-11T00:00:00Z"
+  at: "2026-12-13T05:56:33Z"
+stale_after: "2027-06-13T05:56:33Z"
 ---
 
 # Split of `hooks/register.tsx` into parts
@@ -162,7 +162,7 @@ disposes of it when the role is lost. `tick` in `scan.tsx` calls it after each r
 ## The validator's report
 
 In CI (`.github/workflows/ci.yml`), `claude plugin validate --strict` runs against a staged copy
-of `vendor.json` `output[]` (which omits repo-dev files such as root `CLAUDE.md` that are not
+of `vendor.json` `output[]` (which omits project files such as `AGENTS.md` that are not
 shipped). Its contract lines for `./register.tsx` are:
 
 ```

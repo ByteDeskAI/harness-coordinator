@@ -6,8 +6,8 @@ status: stable
 tags: [settings, configuration, state, notifications, limits, website]
 generated:
   by: process:codex
-  at: "2026-12-12T21:02:24Z"
-stale_after: "2027-06-12T21:02:24Z"
+  at: "2026-12-13T05:56:33Z"
+stale_after: "2027-06-13T05:56:33Z"
 ---
 
 # State Files, Settings & Limits
@@ -170,12 +170,14 @@ node scripts/check-atoms.mjs
 
 In CI (`.github/workflows/ci.yml`), `claude plugin validate --strict` runs against a temporary
 directory staged from `vendor.json` `output[]` (`.claude-plugin`, `hooks`, `lib`, `views`,
-`types`, `README.md`, `LICENSE`), omitting repository-development files like `CLAUDE.md` that are
+`types`, `README.md`, `LICENSE`), omitting project instructions like `AGENTS.md` that are
 not shipped to the marketplace.
 
 The tests use synthetic session names and folders only.
 
 ## Documentation site
+
+Both `.rules/config.json` and `site/deploy.config.json` select the public `plugin-full` pack from [ryanhelms/rulebook-global-hub](https://github.com/ryanhelms/rulebook-global-hub). Review the commit and file hashes in `.rules/hub-lock.json` when refreshing the pack. Rulebook 0.8.0 imports `AGENTS.md` through `.claude/rules/rulebook-agent-instructions.md` so project instructions stay out of the plugin root.
 
 Use [Helms-AI/harness-coordinator](https://github.com/Helms-AI/harness-coordinator) as the repository in both `site/plugin.site.json` and `site/deploy.config.json`. The shared packages use the `@helms-ai` scope.
 
