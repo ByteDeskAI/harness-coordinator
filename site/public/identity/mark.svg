@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Harness Coordinator">
+  <g fill="#347CFF">
+    <path d="M32 26H40V57H32ZM23 19 29 25 14 41V57H6V38ZM49 19 66 38V57H58V41L43 25Z"/>
+    <circle cx="10" cy="57" r="9"/><circle cx="36" cy="57" r="9"/><circle cx="62" cy="57" r="9"/>
+  </g>
+  <circle fill="#FF6B16" cx="36" cy="13" r="9"/>
+</svg>
