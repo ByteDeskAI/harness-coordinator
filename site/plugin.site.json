@@ -13,12 +13,14 @@
     {
       "id": "claude",
       "label": "Claude Code",
+      "harnessPrompt": "Add ryanhelms/marketplace to Claude Code.\nInstall Harness Coordinator from that marketplace.",
       "command": "claude plugin marketplace add ryanhelms/marketplace && claude plugin install harness-coordinator@ryanhelms",
       "note": "Requires Claude Code 2.1.337+ on macOS or Linux. Or run /plugin install harness-coordinator@ryanhelms inside Claude Code."
     },
     {
       "id": "codex",
       "label": "OpenAI Codex",
+      "harnessPrompt": "Add the ryanhelms marketplace to Codex so I can browse its catalog. Harness Coordinator itself runs in Claude Code.",
       "command": "codex plugin marketplace add https://github.com/ryanhelms/marketplace",
       "note": "Claude Code hooks plugin only (listed in the marketplace catalog for parity). Running Codex sessions are automatically discovered and mirrored from Claude Code via ps and tmux."
     }
@@ -58,19 +60,33 @@
   "quickstart": [
     {
       "title": "Install from ryanhelms/marketplace",
+      "harnessPrompt": "Add ryanhelms/marketplace to Claude Code.\nInstall Harness Coordinator from that marketplace.",
       "command": "claude plugin marketplace add ryanhelms/marketplace && claude plugin install harness-coordinator@ryanhelms"
     },
     {
       "title": "Open the live board inside Claude Code",
+      "harnessPrompt": "Open the live agent board beside this Claude Code conversation.",
       "command": "/agent-board"
     },
     {
       "title": "List sessions or read a tmux pane",
+      "harnessPrompt": "List the agent sessions on this machine, starting with the ones that need my attention.",
       "command": "/agent-sessions"
     },
     {
       "title": "Run local plugin tests and atom parity checks",
-      "command": "claude plugin test . && node scripts/check-atoms.mjs"
+      "harnessPrompt": "Test the Claude Code plugin in this directory.\nCheck the plugin's UI atoms for parity.",
+      "command": "claude plugin test . && node scripts/check-atoms.mjs",
+      "steps": [
+        {
+          "harnessPrompt": "Test the Claude Code plugin in this directory.",
+          "command": "claude plugin test ."
+        },
+        {
+          "harnessPrompt": "Check the plugin's UI atoms for parity.",
+          "command": "node scripts/check-atoms.mjs"
+        }
+      ]
     }
   ],
   "releases": [

@@ -1,0 +1,119 @@
+{
+  "claude plugin marketplace add ryanhelms/marketplace\nclaude plugin install harness-coordinator@ryanhelms": "Add ryanhelms/marketplace to Claude Code.\nInstall Harness Coordinator from that marketplace.",
+  "/agent-sessions [list]": {
+    "harnessPrompt": "List all agent sessions, starting with those that need my attention.",
+    "command": "/agent-sessions list"
+  },
+  "claude plugin test .\nnode scripts/check-atoms.mjs": {
+    "harnessPrompt": "Test the Claude Code plugin in this directory.\nCheck the plugin's UI atoms for parity.",
+    "steps": [
+      {
+        "harnessPrompt": "Test the Claude Code plugin in this directory.",
+        "command": "claude plugin test ."
+      },
+      {
+        "harnessPrompt": "Check the plugin's UI atoms for parity.",
+        "command": "node scripts/check-atoms.mjs"
+      }
+    ]
+  },
+  "/plugin install harness-coordinator@ryanhelms": "Install Harness Coordinator in Claude Code from the ryanhelms marketplace.",
+  "cd site\nnpm ci --ignore-scripts --no-fund --no-audit\nnpm run typecheck\nnpm test\nnpm run check:rules\nnpm run validate:deploy\nnpm run build": {
+    "harnessPrompt": "Work in the site directory.\nInstall the locked dependencies with scripts, funding prompts and audit disabled.\nCheck TypeScript.\nRun the tests.\nCheck rulebook synchronization.\nValidate the deployment settings.\nBuild the site locally.",
+    "steps": [
+      {
+        "harnessPrompt": "In the site directory, install locked dependencies without lifecycle scripts, funding messages or an audit.",
+        "command": "cd site\nnpm ci --ignore-scripts --no-fund --no-audit"
+      },
+      {
+        "harnessPrompt": "Check TypeScript in the site directory.",
+        "command": "npm run typecheck"
+      },
+      {
+        "harnessPrompt": "Run tests in the site directory.",
+        "command": "npm test"
+      },
+      {
+        "harnessPrompt": "Verify Rulebook synchronization from the site directory.",
+        "command": "npm run check:rules"
+      },
+      {
+        "harnessPrompt": "Validate deployment settings in the site directory.",
+        "command": "npm run validate:deploy"
+      },
+      {
+        "harnessPrompt": "Build the site locally from its directory.",
+        "command": "npm run build"
+      }
+    ]
+  },
+  "ls ~/.local/state/harness-coordinator/spawns/\nrm ~/.local/state/harness-coordinator/spawns/<the scope's file>.json": {
+    "harnessPrompt": "List the saved coordinator spawn records.\nAfter I confirm the scope, remove only its JSON record.",
+    "steps": [
+      {
+        "harnessPrompt": "List the saved coordinator spawn records.",
+        "command": "ls ~/.local/state/harness-coordinator/spawns/"
+      },
+      {
+        "harnessPrompt": "After I confirm the scope, remove only its JSON record under ~/.local/state/harness-coordinator/spawns/.",
+        "command": "rm ~/.local/state/harness-coordinator/spawns/<the scope's file>.json"
+      }
+    ]
+  },
+  "/agent-board [session name]": {
+    "harnessPrompt": "Open the fleet board and focus the storefront session.",
+    "command": "/agent-board storefront"
+  },
+  "/agent-board <name>": {
+    "harnessPrompt": "Open the fleet board and focus the storefront session.",
+    "command": "/agent-board storefront"
+  },
+  "/agent-sessions read <name|%pane> [lines]": {
+    "harnessPrompt": "Show the last 30 lines from the storefront tmux pane.",
+    "command": "/agent-sessions read storefront 30"
+  },
+  "/model": "Show the model picker for this Claude Code session.",
+  "claude --bg": "Start a Claude Code session in the background.",
+  "claude --bg -n <name> --permission-mode default <brief>": "Start a named background Claude Code session with my brief and the default permission mode.",
+  "claude agents": "Show the Claude Code agents running on this machine.",
+  "claude agents --json": "List the Claude Code agents as JSON.",
+  "claude agents --json --all": "List all Claude Code agents as JSON, including inactive sessions.",
+  "claude attach": "Attach to the Claude Code agent with the ID I give you.",
+  "claude attach <id>": "Attach to the Claude Code agent with the ID I give you.",
+  "claude logs <id>": "Show the logs for the Claude Code agent I select.",
+  "claude plugin test": "Run the Claude Code plugin tests for this checkout.",
+  "claude plugin test .": "Run the Claude Code plugin tests for this checkout.",
+  "claude plugin validate --strict": "Validate the Claude Code plugin in strict mode.",
+  "claude stop <id>": "Stop the Claude Code agent with the ID I specify.",
+  "git rev-parse --show-toplevel": "Find the root of this Git checkout.",
+  "node scripts/check-atoms.mjs": "Check Harness Coordinator's UI atoms for parity.",
+  "npm run sync:deps -- --dry-run": "Preview dependency updates without changing any files.",
+  "ps -axo pid=,ppid=,tty=,args=": "List local processes with their process IDs, parent IDs, terminals and arguments. Keep sensitive arguments private.",
+  "tmux -V": "Tell me which version of tmux is installed.",
+  "tmux attach": "Attach my terminal to a running tmux session.",
+  "tmux capture-pane": "Capture the text in the current tmux pane.",
+  "tmux has-session -t =<name>": "Check whether a tmux session exactly matches the name I give you.",
+  "tmux kill-session -t <name>": "Close the named tmux session after I confirm its name.",
+  "tmux list-panes": "List the panes in the current tmux window.",
+  "tmux new-session": "Create a new tmux session.",
+  "tmux new-session -d -s <name> -c <folder> claude -n <name> --permission-mode default <brief>": "Start a detached tmux session in my chosen folder. Give Claude Code the same session name and my brief, using the default permission mode.",
+  "dispatch": {
+    "harnessPrompt": "Prepare a brief for the storefront session titled “Check navigation” asking “Can you review the mobile menu?” and let me confirm before sending.",
+    "mcp": "{\"name\":\"dispatch\",\"arguments\":{\"to\":\"storefront\",\"subject\":\"Check navigation\",\"text\":\"Can you review the mobile menu?\"}}",
+    "inline": true
+  },
+  "send-keys -l": {
+    "harnessPrompt": "Type “Review the mobile menu” literally in the selected tmux pane without pressing Enter.",
+    "command": "tmux send-keys -t \"<pane>\" -l \"Review the mobile menu\""
+  },
+  "paste-buffer -p -d": {
+    "harnessPrompt": "Paste the tmux buffer into the selected pane in bracketed mode and remove the buffer afterward.",
+    "command": "tmux paste-buffer -p -d -t \"<pane>\""
+  },
+  "/agent-board": "Open the live fleet board next to this conversation.",
+  "/agent-sessions": "List all discovered agent sessions, starting with the ones that need me.",
+  "mcp__harness-coordinator__dispatch": {
+    "harnessPrompt": "Prepare a brief for the storefront session titled “Check navigation” asking “Can you review the mobile menu?” and let me confirm before sending.",
+    "mcp": "{\"name\":\"dispatch\",\"arguments\":{\"to\":\"storefront\",\"subject\":\"Check navigation\",\"text\":\"Can you review the mobile menu?\"}}"
+  }
+}
