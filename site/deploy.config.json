@@ -2,7 +2,7 @@
   "configured": true,
   "pluginName": "harness-coordinator",
   "repository": "https://github.com/Helms-AI/harness-coordinator",
-  "marketplace": "ryanhelms/marketplace",
+  "marketplace": "Helms-AI/marketplace",
   "marketplaceAlias": "ryanhelms",
   "sitePath": "site",
   "pluginPath": ".",

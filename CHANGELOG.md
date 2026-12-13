@@ -2,7 +2,7 @@
 
 The plugin follows [Semantic Versioning](https://semver.org). Bump `version` in
 `.claude-plugin/plugin.json` for every release; pushes to `main` automatically vendor
-the updated plugin into `ryanhelms/marketplace`.
+the updated plugin into `Helms-AI/marketplace`.
 
 ## 0.2.1 (2026-12-12)
 

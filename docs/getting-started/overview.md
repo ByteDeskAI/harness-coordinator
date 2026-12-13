@@ -6,8 +6,8 @@ status: stable
 tags: [overview, harness-coordinator, board, claude-code]
 generated:
   by: plugin-forge/0.4.0
-  at: "2026-12-11T13:30:00Z"
-stale_after: "2027-06-11T00:00:00Z"
+  at: "2026-12-13T22:08:00Z"
+stale_after: "2027-06-13T22:08:00Z"
 ---
 
 # harness-coordinator
@@ -32,7 +32,7 @@ nothing read from a screen or a transcript is stored.
 ## Install
 
 ```bash
-claude plugin marketplace add ryanhelms/marketplace
+claude plugin marketplace add Helms-AI/marketplace
 claude plugin install harness-coordinator@ryanhelms
 ```
 

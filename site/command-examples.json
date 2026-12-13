@@ -1,5 +1,5 @@
 {
-  "claude plugin marketplace add ryanhelms/marketplace\nclaude plugin install harness-coordinator@ryanhelms": "Add ryanhelms/marketplace to Claude Code.\nInstall Harness Coordinator from that marketplace.",
+  "claude plugin marketplace add Helms-AI/marketplace\nclaude plugin install harness-coordinator@ryanhelms": "Add Helms-AI/marketplace to Claude Code.\nInstall Harness Coordinator from that marketplace.",
   "/agent-sessions [list]": {
     "harnessPrompt": "List all agent sessions, starting with those that need my attention.",
     "command": "/agent-sessions list"
