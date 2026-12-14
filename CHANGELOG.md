@@ -4,6 +4,10 @@ The plugin follows [Semantic Versioning](https://semver.org). Bump `version` in
 `.claude-plugin/plugin.json` for every release; pushes to `main` automatically vendor
 the updated plugin into `Helms-AI/marketplace`.
 
+## 0.2.2 (2026-12-14)
+
+- Install commands use the `helms-ai` marketplace name. The marketplace catalog was renamed from `ryanhelms`.
+
 ## 0.2.1 (2026-12-12)
 
 - Updated the plugin and website repository links to Helms-AI/harness-coordinator after the transfer.

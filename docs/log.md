@@ -1,5 +1,9 @@
 # Documentation Log
 
+## 2026-12-14
+
+- Version 0.2.2 uses the `helms-ai` marketplace name in install commands. The catalog was renamed from `ryanhelms`.
+
 ## 2026-12-13
 
 - Updated GitHub links and setup examples for the repositories now owned by Helms-AI. The installed marketplace alias remains `ryanhelms`.

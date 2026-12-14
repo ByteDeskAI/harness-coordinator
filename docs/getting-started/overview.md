@@ -33,10 +33,10 @@ nothing read from a screen or a transcript is stored.
 
 ```bash
 claude plugin marketplace add Helms-AI/marketplace
-claude plugin install harness-coordinator@ryanhelms
+claude plugin install harness-coordinator@helms-ai
 ```
 
-Or inside Claude Code: `/plugin install harness-coordinator@ryanhelms`.
+Or inside Claude Code: `/plugin install harness-coordinator@helms-ai`.
 
 ### What it needs
 

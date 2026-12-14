@@ -1,5 +1,5 @@
 {
-  "claude plugin marketplace add Helms-AI/marketplace\nclaude plugin install harness-coordinator@ryanhelms": "Add Helms-AI/marketplace to Claude Code.\nInstall Harness Coordinator from that marketplace.",
+  "claude plugin marketplace add Helms-AI/marketplace\nclaude plugin install harness-coordinator@helms-ai": "Add Helms-AI/marketplace to Claude Code.\nInstall Harness Coordinator from that marketplace.",
   "/agent-sessions [list]": {
     "harnessPrompt": "List all agent sessions, starting with those that need my attention.",
     "command": "/agent-sessions list"
@@ -17,7 +17,7 @@
       }
     ]
   },
-  "/plugin install harness-coordinator@ryanhelms": "Install Harness Coordinator in Claude Code from the ryanhelms marketplace.",
+  "/plugin install harness-coordinator@helms-ai": "Install Harness Coordinator in Claude Code from the helms-ai marketplace.",
   "cd site\nnpm ci --ignore-scripts --no-fund --no-audit\nnpm run typecheck\nnpm test\nnpm run check:rules\nnpm run validate:deploy\nnpm run build": {
     "harnessPrompt": "Work in the site directory.\nInstall the locked dependencies with scripts, funding prompts and audit disabled.\nCheck TypeScript.\nRun the tests.\nCheck rulebook synchronization.\nValidate the deployment settings.\nBuild the site locally.",
     "steps": [
