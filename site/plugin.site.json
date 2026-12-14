@@ -15,7 +15,7 @@
       "label": "Claude Code",
       "harnessPrompt": "Add Helms-AI/marketplace to Claude Code.\nInstall Harness Coordinator from that marketplace.",
       "command": "claude plugin marketplace add Helms-AI/marketplace && claude plugin install harness-coordinator@ryanhelms",
-      "note": "Requires Claude Code 2.1.337+ on macOS or Linux. Or run /plugin install harness-coordinator@ryanhelms inside Claude Code."
+      "note": "You’ll need Claude Code 2.1.337 or later on macOS or Linux. If you already have the marketplace, ask Claude Code, “Install Harness Coordinator from the ryanhelms marketplace.”"
     },
     {
       "id": "codex",
