@@ -2,8 +2,8 @@
   "name": "harness-coordinator",
   "displayName": "Harness Coordinator",
   "version": "0.2.1",
-  "headline": "Live operator board for local agent sessions",
-  "summary": "Tracks every Claude, Codex, Gemini, Aider, and opencode session on your machine, mirrors live terminals, surfaces who needs you, drives watched sessions securely, spawns scoped coordinators, and sends confirmed briefs over agent-messaging@1 SPI.",
+  "headline": "See which sessions need you",
+  "summary": "Follow your local coding sessions from one board. See who’s waiting for an answer and check what happened before you respond.",
   "marketplace": "Helms-AI/marketplace",
   "marketplaceAlias": "ryanhelms",
   "repository": "https://github.com/Helms-AI/harness-coordinator",
@@ -15,7 +15,7 @@
       "label": "Claude Code",
       "harnessPrompt": "Add Helms-AI/marketplace to Claude Code.\nInstall Harness Coordinator from that marketplace.",
       "command": "claude plugin marketplace add Helms-AI/marketplace && claude plugin install harness-coordinator@ryanhelms",
-      "note": "Requires Claude Code 2.1.337+ on macOS or Linux. Or run /plugin install harness-coordinator@ryanhelms inside Claude Code."
+      "note": "You’ll need Claude Code 2.1.337 or later on macOS or Linux. If you already have the marketplace, ask Claude Code, “Install Harness Coordinator from the ryanhelms marketplace.”"
     },
     {
       "id": "codex",
