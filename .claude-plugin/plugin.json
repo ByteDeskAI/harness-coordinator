@@ -1,14 +1,14 @@
 {
   "name": "harness-coordinator",
-  "displayName": "Harness Coordinator",
-  "description": "A live board of the agent sessions on this machine (Claude, Codex, Aider and others): who needs you, scopes and their coordinators, each session's terminal mirrored live, which you can type into, and briefs between sessions over agent-messaging@1 SPI. It notifies you when a session needs you.",
+  "displayName": "ByteDeskAI · Harness Coordinator",
+  "description": "ByteDeskAI · Harness Coordinator — Follow active coding sessions and coordinate them from one board.",
   "version": "0.2.2",
   "author": {
     "name": "Ryan Helms",
     "email": "ryan@helms.ai"
   },
-  "homepage": "https://github.com/Helms-AI/harness-coordinator",
-  "repository": "https://github.com/Helms-AI/harness-coordinator",
+  "homepage": "https://bytedesk.ai/open-source/harness-coordinator",
+  "repository": "https://github.com/ByteDeskAI/harness-coordinator",
   "license": "MIT",
   "engines": {
     "claude-code": ">=2.1.337"
